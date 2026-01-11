@@ -1,0 +1,14 @@
+# Build artifacts
+.build/
+ClaudeUsage.app/
+
+# macOS
+.DS_Store
+
+# Claude Code local settings
+.claude/
+
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
